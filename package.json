@@ -1,0 +1,20 @@
+{
+  "name": "rain-crossmint-example",
+  "version": "1.0.0",
+  "description": "Rain V2 withdrawal integration with Crossmint smart wallets",
+  "private": true,
+  "scripts": {
+    "withdraw": "npx ts-node examples/withdraw.ts",
+    "verify": "npx ts-node examples/verify-signature.ts"
+  },
+  "dependencies": {
+    "@crossmint/wallets-sdk": "latest",
+    "axios": "^1.7.0",
+    "ethers": "^6.13.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.0",
+    "typescript": "^5.6.0"
+  }
+}
